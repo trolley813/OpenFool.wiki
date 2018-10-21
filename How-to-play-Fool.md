@@ -19,4 +19,22 @@ For example, if the trump suit is diamonds (&diams;), &clubs;J beats &clubs;10 (
 
 (Sometimes, lowest card in the suit (the 2) beats an ace of the same suit; so, trump deuce beats all aces, including the trump one, and the trump ace is no longer unbeatable).
 
-TODO: Throwing, passing
+During the turn (the beating) the attacker may _throw_ (i.e. add onto the table) new cards for the defender to beat. The only requirement is that the cards to be thrown must be of one of the ranks already present on the table. For instance, if the &diams;2 was beaten with &diams;5, one can throw any two or any five. If &clubs;5 was thrown and beaten with &clubs;6, then one may throw a six (in addition to deuces and fives), etc.
+
+If the attacker cannot (or doesn't want) to throw any more cards, he or she says "_Done_" (or "_(It's) beaten_"), after that all other players except the defender (or only defender's neighbours, depends on the variation) can throw.
+
+The maximum limit for throwing is 6 cards, however if the defender had had less cards before the turn, the limit is that number of cards (otherwise he or she would have no cards to beat). Usually, if the limit is exceeded, the defender is able to select which cards to beat.
+
+If the defender cannot (or doesn't want) to beat at least one cards, he or she announces "_I take_", after that all  other players can throw some more cards (not exceeding the limit), and then the defender takes (picks up) all cards from the table and adds them to his or her hand (unsuccessful defence). 
+
+If all thrown cards are beaten, and the opponents cannot or don't want to throw more cards (or the limit is reached),
+ then all cards from the table go to the discard pile (they take no part in that hand anymore; successful defence).
+
+In both cases, the turn is ended. All players who have less than 6 cards, starting from the attacker and ending with the defender, replenish their hands from the talon (unless it's empty).
+
+The player sitting to the left of the defender becomes the new attacker after the unsuccessful defence (picking up). Otherwise, the defender becomes the new attacker.
+
+If a player has got rid of all his or her cards and the talon is empty (so he or she cannot receive any more cards), this player becomes the winner. The game continues (skipping this player) until only one player with cards is left.
+This remaining player becomes the loser (and the dealer for the subsequent hand) and is declared _Fool_.
+
+TODO: Passing, examples

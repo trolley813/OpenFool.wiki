@@ -5,3 +5,5 @@ This wiki will provide information about the variations of _Fool_ game and their
 [[How to play Fool]]
 
 [[Variations]]
+
+[[Strategy]]
